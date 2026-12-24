@@ -1,6 +1,6 @@
 baseURL: https://fabienhouang.github.io #https://hugo-toha.github.io
 
-languageCode: en-us
+locale: en-us
 title: "Fabien's Portfolio"
 
 # Use Hugo modules to add theme
@@ -21,7 +21,7 @@ module:
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
 languages:
   en:
-    languageName: English
+    label: English
     weight: 1
 
 # Force a locale to be use, really useful to develop the application ! Should be commented in production, the "weight" should rocks.
