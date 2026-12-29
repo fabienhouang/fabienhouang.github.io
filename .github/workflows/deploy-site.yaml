@@ -31,7 +31,7 @@ jobs:
       run: |
         hugo mod npm pack
         npm install
-        npm install --global sass-embedded
+        npm install --global sass-embedded@1.109.0
 
     - name: Build
       run: hugo --minify
